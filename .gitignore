@@ -1,0 +1,27 @@
+# Environment variables (contains secret API keys)
+.env
+ 
+# Virtual environment
+.venv/
+venv/
+env/
+ 
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+ 
+# Vector database (generated locally)
+chroma_db/
+ 
+# IDE
+.vscode/
+.idea/
+ 
+# OS
+.DS_Store
+Thumbs.db
+ 
+# Logs
+*.log
+ 
